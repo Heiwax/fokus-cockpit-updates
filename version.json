@@ -1,5 +1,5 @@
 {
-  "version": "1.0.100",
+  "version": "1.0.101",
   "apk": "https://raw.githubusercontent.com/Heiwax/fokus-cockpit-updates/beta/handy.apk",
-  "neu": "Harmlose Suchen (z. B. „Person“, „nackt ausgesetzt“) werden nicht mehr gesperrt"
+  "neu": "Vertrauensperson: Liste in der Einrichtung + eigene Nachricht, 18+-Bestätigung, Zustimmung zu Vertrauensperson und Gemeinsam, Export mit Dateiauswahl, ab Android 10"
 }

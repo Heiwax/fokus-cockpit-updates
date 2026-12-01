@@ -1,4 +1,4 @@
-# Für den Mac (1.0.100/169)
+# Für den Mac (1.0.101/170)
 
-- handy-mit-modell.apk.teil0* zusammensetzen: md5 34d3bd754d9c18070834ebbf724dce30
-- mac-1.0.100.tgz: md5 0402aac649779aba6b11bb133aa7f798
+- handy-mit-modell.apk.teil0* zusammensetzen: md5 9cd0d0d49690330de0a8890d301ec0db
+- mac-1.0.101.tgz: md5 c4d4e276ddb1b8846987b60370a77e2a
